@@ -20,8 +20,9 @@ app.add_middleware(
 
 API_KEY = "ziko"
 
-# New player information API
-INFO_API_URL = "https://api-info-by-xalinas-12.vercel.app/player-info"
+# Back to mahir-info-api (2026-12-07): xAlInAs returns
+# "JWT token is temporarily unavailable" and both tools were down.
+INFO_API_URL = "https://mahir-info-api.vercel.app/info"
 
 # Keep the existing icon API
 ITEM_API_URL = "https://mafu-icon-api.onrender.com/icon?key=MAFU&item_id="
